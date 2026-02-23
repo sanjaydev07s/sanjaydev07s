@@ -25,10 +25,19 @@ I work end-to-end: **platform architecture → IaC → CI/CD → Kubernetes → 
 
 ---
 
-## Impact highlights
-- ✅ Led an enterprise IaC transformation: migrated **100+ Terraform workspaces** from Terraform Cloud to **Scalr + OpenTofu** with **zero disruption**
-- ✅ Built reusable templates and standards that make deployments faster, safer, and consistent across environments
-- ✅ Delivered secure-by-default cloud patterns (private networking, identity-first access, policy + governance mindset)
+## Impact highlights (selected)
+- ✅ Built and governed **multi-client, multi-environment** cloud platforms across **25+ environments** (DEV/QA/UAT/PROD/DR), establishing Terraform module standards, naming conventions, branching strategy, and drift control.
+- ✅ Led an enterprise IaC transformation: migrated **100+ Terraform workspaces** from Terraform Cloud to **Scalr + OpenTofu** with **zero disruption**, preserving state/RBAC/CI integrations and driving major cost savings.
+- ✅ Drove **release engineering + CI/CD reliability** using Azure DevOps YAML/Jenkins/Git workflows (gated approvals, artifact promotion, versioning discipline), reducing rollback incidents and improving release consistency in regulated environments.
+- ✅ Built production-grade **Docker + Kubernetes (AKS/EKS)** delivery patterns: image versioning, secure registry integration, Helm templating, rolling updates, and environment-based configuration to stabilize microservices and improve rollout safety.
+- ✅ Implemented **progressive delivery** (blue-green + canary) with traffic shifting and health-based validation, reducing blast radius and enabling fast rollback during high-stakes releases.
+- ✅ Strengthened **private networking** patterns (VNets/VPC, NSGs, Private Endpoints, DNS + peering) including cross-subscription private connectivity to unblock critical integrations.
+- ✅ Strengthened **SRE & observability**: Azure Monitor, App Insights, Log Analytics, Prometheus, Grafana, Splunk — dashboards + alerting for latency, error rates, pod health, and infra utilization to reduce MTTR and improve on-call response.
+- ✅ Rolled out **SonarCloud** across services where quality enforcement didn’t exist — added PR-based analysis, coverage reporting, and consistent quality gates to reduce regression risk.
+- ✅ Led the **Veracode → Snyk migration evaluation**, comparing tooling fit, integration effort, cost, and long-term DevSecOps alignment; drove a practical path for security modernization.
+- ✅ Implemented **Trivy container + IaC scanning** in CI (CVE detection, base image validation, Kubernetes manifest review, Terraform/IaC checks) before registry push and AKS deploy — reducing runtime exposure.
+- ✅ Executed and validated **Disaster Recovery** readiness (Azure Site Recovery / backup validation / runbooks) and standardized DR under IaC for predictable failovers.
+- ✅ Operated in **regulated environments**: CAB/change governance, incident response, RCA, on-call production support — translating business needs into secure, repeatable platform delivery.
 
 ---
 
