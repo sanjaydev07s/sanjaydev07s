@@ -1,54 +1,37 @@
-## Hi there👋 I'm Sanjay Raj
+## Hey there 👋 I'm Sanjay Raj
 
-Senior DevOps / Cloud Platform Engineer focused on building secure, scalable cloud platforms on **Azure & AWS**.
+Senior **DevOps / Cloud Platform Engineer** with a strong **360° DevOps + Platform** skillset — I design, automate, secure, and operate production cloud platforms across **Azure & AWS**.
 
-- ⚙️ I work across the full DevOps lifecycle: IaC → CI/CD → Kubernetes → Reliability → Security
-- 🧱 Strong in **Terraform / OpenTofu / Bicep**, **Azure DevOps**, **Docker / Kubernetes (AKS/EKS)**
-- 🔐 DevSecOps & governance: SonarCloud, Veracode (SAST/SCA), Snyk, RBAC, Managed Identity, Private Endpoints
-- 📍 Toronto, Canada
+I work end-to-end: **platform architecture → IaC → CI/CD → Kubernetes → security → observability → reliability → cost + governance**.
 
----
+- ☁️ **Multi-cloud delivery:** Azure & AWS (AKS/EKS, VNets/VPC, private networking, IAM/RBAC)
+- 🧱 **Platform & IaC ownership:** Terraform / OpenTofu / Bicep (modules, standards, drift control, safe rollouts, reusable patterns)
+- 🚀 **CI/CD at scale:** Azure DevOps, GitHub Actions, Jenkins (gated releases, approvals, artifact/versioning, branching strategies, reusable templates)
+- 🔐 **DevSecOps built-in:** SonarCloud, Veracode (SAST/SCA), Snyk, Trivy (policy-driven pipelines, secret hygiene, least privilege)
+- 📈 **Observability & operations:** monitoring/alerts, dashboards, log analytics, incident response, postmortems, SLO thinking
+- 🧩 **Enterprise networking:** private endpoints, DNS + routing patterns, network security controls, secure connectivity across environments
+- 🤖 **Automation mindset:** Python / Bash / PowerShell to eliminate manual work and speed up delivery
 
-## What I'm currently working on
-- 🚀 Building reusable IaC + pipeline templates for multi-environment releases  
-- 🧪 Improving CI pipeline security and quality gates (SAST/SCA, IaC scan, container scan)
-- 📦 Publishing clean, real-world DevOps projects + notes (no copy/paste templates)
-
----
-
-## Tools & Tech
-**Cloud:** Azure, AWS  
-**IaC:** Terraform, OpenTofu, Bicep  
-**Containers:** Docker, Kubernetes (AKS, EKS), Helm  
-**CI/CD:** Azure DevOps, Jenkins, GitHub Actions  
-**Observability:** Azure Monitor, CloudWatch, Prometheus, Grafana, Splunk  
-**Security:** Veracode, Snyk, SonarCloud, Trivy  
-**Scripting:** Python, Bash, PowerShell  
+📍 Toronto, Canada
 
 ---
 
-## Highlighted work
-- ✅ Migrated **100+ Terraform workspaces** from Terraform Cloud to Scalr + OpenTofu with zero disruption  
-- ✅ Built standardized CI/CD patterns and reusable templates to improve speed + consistency  
-- ✅ Designed secure private networking patterns (VNets/VPC, Private Endpoints, RBAC)
+## What I’m currently doing (senior-level focus)
+- 🏗️ Building a **standardized platform layer** (IaC modules + pipeline templates) used across multiple environments and teams  
+- 🔁 Hardening release reliability: **deployment safety, rollback strategy, environment parity, and drift prevention**
+- 🛡️ Expanding **security gates**: SAST/SCA + container scanning + IaC scanning + governance checks directly in CI
+- 📊 Improving **observability**: stronger alert signals, cleaner dashboards, better troubleshooting paths for production support
+- ⚙️ Automating “painful” platform work: access provisioning, repeatable infra changes, and self-serve workflows
+
+---
+
+## Impact highlights
+- ✅ Led an enterprise IaC transformation: migrated **100+ Terraform workspaces** from Terraform Cloud to **Scalr + OpenTofu** with **zero disruption**
+- ✅ Built reusable templates and standards that make deployments faster, safer, and consistent across environments
+- ✅ Delivered secure-by-default cloud patterns (private networking, identity-first access, policy + governance mindset)
 
 ---
 
 ## How to reach me
-- 📧 Email: sanjayraj.dev07@gmail.com
-- 🔗 LinkedIn: https://www.linkedin.com/in/sanjay-raj-devops
-
-<!--
-**sanjaydev07s/sanjaydev07s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📧 Email: sanjayraj.dev07@gmail.com  
+- 🔗 LinkedIn: https://www.linkedin.com/in/sanjay-raj-devops  
